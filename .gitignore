@@ -1,0 +1,13 @@
+build/
+dist/
+debug/
+disassembly/
+nbproject/private/
+*.o
+*.d
+*.lst
+*.err
+*.cof
+*.map
+*.elf
+.generated_files/
