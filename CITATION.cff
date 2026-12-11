@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Si usas este trabajo, por favor cítalo y menciona a sus autores."
-title: "Microcontroladores PIC18F: PWM por software, interrupciones y timers en ensamblador"
+title: "Microcontroladores: PIC18F, AVR (Arduino) y ESP32. Proyectos y laboratorios"
 type: software
 authors:
   - family-names: Nieto Cruz
     given-names: Hosman Javier
   - family-names: Muñoz Alvarez
     given-names: Luis Esteban
-repository-code: "https://github.com/oHs-coder/PIC18F-Microcontrollers-Portfolio"
+repository-code: "https://github.com/oHs-coder/Microcontrollers-Portfolio"
 license: MIT
-keywords: [PIC18F, PIC18F25K50, assembly, MPASM, PWM, interrupciones, timers, microcontroladores]
+keywords: [PIC18F, PIC18F25K50, ATmega328P, Arduino, ESP32, assembly, MPASM, PWM, interrupciones, timers, microcontroladores]
