@@ -4,7 +4,7 @@
 
 Un Arduino UNO selecciona, con un botón, entre **9 configuraciones de un banco de resistencias conmutadas** de un regulador de voltaje LM317, y mide por el puerto serie el voltaje que entrega.
 
-📁 Código: [`lm317-arduino-regulator.ino`](lm317-arduino-regulator.ino) · Repositorio de origen: [`DDuC---Hosman-Nieto-2025-1`](https://github.com/oHs-coder/DDuC---Hosman-Nieto-2025-1)
+📁 Código: [`lm317-arduino-regulator.ino`](lm317-arduino-regulator.ino) · Repositorio de origen: `DDuC---Hosman-Nieto-2025-1` (repositorio de respaldo del curso, privado)
 
 ## Funcionamiento
 
